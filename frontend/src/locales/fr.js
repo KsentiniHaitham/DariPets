@@ -2,6 +2,11 @@ export default {
   brand: 'DariPets',
   brandTagline: 'داري بيتس',
   currency: 'MAD',
+  demo: {
+    label: 'Démo',
+    text: "Gardiens d'exemple : la connexion et les réservations sont indisponibles pour le moment.",
+    serverDown: 'Le service est momentanément indisponible. Réessayez dans une minute.',
+  },
   nav: {
     home: 'Accueil',
     search: 'Trouver un gardien',

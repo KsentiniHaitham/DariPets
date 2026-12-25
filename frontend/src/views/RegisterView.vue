@@ -4,6 +4,7 @@ import { useI18n } from 'vue-i18n'
 import { useRouter, useRoute } from 'vue-router'
 import { useAuthStore } from '@/stores/auth.js'
 import api from '@/services/api.js'
+import { demoMode } from '@/demo'
 
 const { t } = useI18n()
 const router = useRouter()
@@ -64,7 +65,7 @@ async function submit() {
         </v-row>
 
         <v-alert v-if="error" type="error" variant="tonal" class="mb-4">{{ error }}</v-alert>
-        <v-btn type="submit" color="primary" size="large" block :loading="loading">{{ t('auth.submitRegister') }}</v-btn>
+        <v-btn type="submit" color="primary" size="large" block :loading="loading" :disabled="demoMode === true">{{ t('auth.submitRegister') }}</v-btn>
       </v-form>
       <div class="text-center mt-4 text-body-2">
         {{ t('auth.haveAccount') }}

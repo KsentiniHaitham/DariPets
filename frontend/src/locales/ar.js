@@ -2,6 +2,11 @@ export default {
   brand: 'داري بيتس',
   brandTagline: 'DariPets',
   currency: 'درهم',
+  demo: {
+    label: 'تجريبي',
+    text: 'بيانات تجريبية: تسجيل الدخول والحجز غير متاحين حالياً.',
+    serverDown: 'الخدمة غير متاحة مؤقتاً. حاول مرة أخرى بعد دقيقة.',
+  },
   nav: {
     home: 'الرئيسية',
     search: 'ابحث عن مربٍّ',

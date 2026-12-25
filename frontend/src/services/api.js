@@ -1,4 +1,5 @@
 import axios from 'axios'
+import { isPublicRead, publicReadAdapter } from '@/demo'
 
 // En dev : '/api' passe par le proxy Vite vers le backend local.
 // En prod (Vercel) : VITE_API_URL pointe vers le backend Render, ex. https://daripets-api.onrender.com/api
@@ -13,6 +14,7 @@ api.interceptors.request.use((config) => {
   if (token) {
     config.headers.Authorization = `Bearer ${token}`
   }
+  if (isPublicRead(config)) config.adapter = publicReadAdapter
   return config
 })
 

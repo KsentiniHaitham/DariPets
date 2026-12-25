@@ -1,0 +1,701 @@
+{
+ "cities": [
+  {
+   "id": -1,
+   "name": "Casablanca",
+   "nameAr": "الدار البيضاء",
+   "region": {
+    "id": -1,
+    "name": "Casablanca-Settat",
+    "nameAr": "الدار البيضاء سطات"
+   },
+   "latitude": 33.5731,
+   "longitude": -7.5898
+  },
+  {
+   "id": -2,
+   "name": "Mohammedia",
+   "nameAr": "المحمدية",
+   "region": {
+    "id": -1,
+    "name": "Casablanca-Settat",
+    "nameAr": "الدار البيضاء سطات"
+   },
+   "latitude": 33.6861,
+   "longitude": -7.3829
+  },
+  {
+   "id": -3,
+   "name": "Settat",
+   "nameAr": "سطات",
+   "region": {
+    "id": -1,
+    "name": "Casablanca-Settat",
+    "nameAr": "الدار البيضاء سطات"
+   },
+   "latitude": 33.001,
+   "longitude": -7.616
+  },
+  {
+   "id": -4,
+   "name": "El Jadida",
+   "nameAr": "الجديدة",
+   "region": {
+    "id": -1,
+    "name": "Casablanca-Settat",
+    "nameAr": "الدار البيضاء سطات"
+   },
+   "latitude": 33.2316,
+   "longitude": -8.5007
+  },
+  {
+   "id": -5,
+   "name": "Rabat",
+   "nameAr": "الرباط",
+   "region": {
+    "id": -2,
+    "name": "Rabat-Salé-Kénitra",
+    "nameAr": "الرباط سلا القنيطرة"
+   },
+   "latitude": 34.0209,
+   "longitude": -6.8416
+  },
+  {
+   "id": -6,
+   "name": "Salé",
+   "nameAr": "سلا",
+   "region": {
+    "id": -2,
+    "name": "Rabat-Salé-Kénitra",
+    "nameAr": "الرباط سلا القنيطرة"
+   },
+   "latitude": 34.0531,
+   "longitude": -6.7985
+  },
+  {
+   "id": -7,
+   "name": "Kénitra",
+   "nameAr": "القنيطرة",
+   "region": {
+    "id": -2,
+    "name": "Rabat-Salé-Kénitra",
+    "nameAr": "الرباط سلا القنيطرة"
+   },
+   "latitude": 34.261,
+   "longitude": -6.5802
+  },
+  {
+   "id": -8,
+   "name": "Témara",
+   "nameAr": "تمارة",
+   "region": {
+    "id": -2,
+    "name": "Rabat-Salé-Kénitra",
+    "nameAr": "الرباط سلا القنيطرة"
+   },
+   "latitude": 33.9287,
+   "longitude": -6.9067
+  },
+  {
+   "id": -9,
+   "name": "Marrakech",
+   "nameAr": "مراكش",
+   "region": {
+    "id": -3,
+    "name": "Marrakech-Safi",
+    "nameAr": "مراكش آسفي"
+   },
+   "latitude": 31.6295,
+   "longitude": -7.9811
+  },
+  {
+   "id": -10,
+   "name": "Safi",
+   "nameAr": "آسفي",
+   "region": {
+    "id": -3,
+    "name": "Marrakech-Safi",
+    "nameAr": "مراكش آسفي"
+   },
+   "latitude": 32.2994,
+   "longitude": -9.2372
+  },
+  {
+   "id": -11,
+   "name": "Essaouira",
+   "nameAr": "الصويرة",
+   "region": {
+    "id": -3,
+    "name": "Marrakech-Safi",
+    "nameAr": "مراكش آسفي"
+   },
+   "latitude": 31.5085,
+   "longitude": -9.7595
+  },
+  {
+   "id": -12,
+   "name": "Fès",
+   "nameAr": "فاس",
+   "region": {
+    "id": -4,
+    "name": "Fès-Meknès",
+    "nameAr": "فاس مكناس"
+   },
+   "latitude": 34.0181,
+   "longitude": -5.0078
+  },
+  {
+   "id": -13,
+   "name": "Meknès",
+   "nameAr": "مكناس",
+   "region": {
+    "id": -4,
+    "name": "Fès-Meknès",
+    "nameAr": "فاس مكناس"
+   },
+   "latitude": 33.8935,
+   "longitude": -5.5473
+  },
+  {
+   "id": -14,
+   "name": "Ifrane",
+   "nameAr": "إفران",
+   "region": {
+    "id": -4,
+    "name": "Fès-Meknès",
+    "nameAr": "فاس مكناس"
+   },
+   "latitude": 33.5333,
+   "longitude": -5.11
+  },
+  {
+   "id": -15,
+   "name": "Tanger",
+   "nameAr": "طنجة",
+   "region": {
+    "id": -5,
+    "name": "Tanger-Tétouan-Al Hoceïma",
+    "nameAr": "طنجة تطوان الحسيمة"
+   },
+   "latitude": 35.7595,
+   "longitude": -5.834
+  },
+  {
+   "id": -16,
+   "name": "Tétouan",
+   "nameAr": "تطوان",
+   "region": {
+    "id": -5,
+    "name": "Tanger-Tétouan-Al Hoceïma",
+    "nameAr": "طنجة تطوان الحسيمة"
+   },
+   "latitude": 35.5785,
+   "longitude": -5.3684
+  },
+  {
+   "id": -17,
+   "name": "Al Hoceïma",
+   "nameAr": "الحسيمة",
+   "region": {
+    "id": -5,
+    "name": "Tanger-Tétouan-Al Hoceïma",
+    "nameAr": "طنجة تطوان الحسيمة"
+   },
+   "latitude": 35.2517,
+   "longitude": -3.9372
+  },
+  {
+   "id": -18,
+   "name": "Agadir",
+   "nameAr": "أكادير",
+   "region": {
+    "id": -6,
+    "name": "Souss-Massa",
+    "nameAr": "سوس ماسة"
+   },
+   "latitude": 30.4278,
+   "longitude": -9.5981
+  },
+  {
+   "id": -19,
+   "name": "Taroudant",
+   "nameAr": "تارودانت",
+   "region": {
+    "id": -6,
+    "name": "Souss-Massa",
+    "nameAr": "سوس ماسة"
+   },
+   "latitude": 30.4703,
+   "longitude": -8.8766
+  },
+  {
+   "id": -20,
+   "name": "Oujda",
+   "nameAr": "وجدة",
+   "region": {
+    "id": -7,
+    "name": "Oriental",
+    "nameAr": "الشرق"
+   },
+   "latitude": 34.6814,
+   "longitude": -1.9086
+  },
+  {
+   "id": -21,
+   "name": "Nador",
+   "nameAr": "الناظور",
+   "region": {
+    "id": -7,
+    "name": "Oriental",
+    "nameAr": "الشرق"
+   },
+   "latitude": 35.1688,
+   "longitude": -2.9335
+  },
+  {
+   "id": -22,
+   "name": "Béni Mellal",
+   "nameAr": "بني ملال",
+   "region": {
+    "id": -8,
+    "name": "Béni Mellal-Khénifra",
+    "nameAr": "بني ملال خنيفرة"
+   },
+   "latitude": 32.3373,
+   "longitude": -6.3498
+  },
+  {
+   "id": -23,
+   "name": "Khénifra",
+   "nameAr": "خنيفرة",
+   "region": {
+    "id": -8,
+    "name": "Béni Mellal-Khénifra",
+    "nameAr": "بني ملال خنيفرة"
+   },
+   "latitude": 32.9394,
+   "longitude": -5.6681
+  }
+ ],
+ "services": [
+  {
+   "id": -1,
+   "code": "home_boarding",
+   "name": "Garde à domicile (chez le gardien)",
+   "nameAr": "الإيواء في المنزل",
+   "icon": "mdi-home-heart"
+  },
+  {
+   "id": -2,
+   "code": "pet_sitting",
+   "name": "Garde chez le propriétaire",
+   "nameAr": "الرعاية في منزل المالك",
+   "icon": "mdi-paw"
+  },
+  {
+   "id": -3,
+   "code": "dog_walking",
+   "name": "Promenade de chien",
+   "nameAr": "تمشية الكلاب",
+   "icon": "mdi-walk"
+  },
+  {
+   "id": -4,
+   "code": "day_care",
+   "name": "Garderie de jour",
+   "nameAr": "الحضانة النهارية",
+   "icon": "mdi-weather-sunny"
+  },
+  {
+   "id": -5,
+   "code": "drop_in_visit",
+   "name": "Visite à domicile",
+   "nameAr": "زيارة منزلية",
+   "icon": "mdi-map-marker-check"
+  }
+ ],
+ "profiles": [
+  {
+   "id": -2,
+   "user": {
+    "id": -4,
+    "firstName": "Salma",
+    "lastName": "Idrissi",
+    "type": "sitter",
+    "city": {
+     "id": -5,
+     "name": "Rabat",
+     "nameAr": "الرباط",
+     "latitude": 34.0209,
+     "longitude": -6.8416
+    },
+    "bio": "Vétérinaire de formation, j'adore les chats",
+    "fullName": "Salma Idrissi"
+   },
+   "headline": "Vétérinaire de formation, j'adore les chats",
+   "description": "Vétérinaire de formation, j'adore les chats. Je propose des prestations de qualité adaptées à vos compagnons à Rabat.",
+   "hourlyRate": "100.00",
+   "dailyRate": "200.00",
+   "experienceYears": 8,
+   "acceptedAnimalTypes": "cat,dog,rodent",
+   "services": [
+    {
+     "id": -2,
+     "code": "pet_sitting",
+     "name": "Garde chez le propriétaire",
+     "nameAr": "الرعاية في منزل المالك",
+     "icon": "mdi-paw"
+    },
+    {
+     "id": -5,
+     "code": "drop_in_visit",
+     "name": "Visite à domicile",
+     "nameAr": "زيارة منزلية",
+     "icon": "mdi-map-marker-check"
+    }
+   ],
+   "verified": true,
+   "rating": 4.9,
+   "reviewCount": 41,
+   "serviceRadius": 15
+  },
+  {
+   "id": -1,
+   "user": {
+    "id": -3,
+    "firstName": "Karim",
+    "lastName": "El Alaoui",
+    "type": "sitter",
+    "city": {
+     "id": -1,
+     "name": "Casablanca",
+     "nameAr": "الدار البيضاء",
+     "latitude": 33.5731,
+     "longitude": -7.5898
+    },
+    "bio": "Passionné d'animaux depuis toujours",
+    "fullName": "Karim El Alaoui"
+   },
+   "headline": "Passionné d'animaux depuis toujours",
+   "description": "Passionné d'animaux depuis toujours. Je propose des prestations de qualité adaptées à vos compagnons à Casablanca.",
+   "hourlyRate": "80.00",
+   "dailyRate": "150.00",
+   "experienceYears": 5,
+   "acceptedAnimalTypes": "dog,cat",
+   "services": [
+    {
+     "id": -1,
+     "code": "home_boarding",
+     "name": "Garde à domicile (chez le gardien)",
+     "nameAr": "الإيواء في المنزل",
+     "icon": "mdi-home-heart"
+    },
+    {
+     "id": -3,
+     "code": "dog_walking",
+     "name": "Promenade de chien",
+     "nameAr": "تمشية الكلاب",
+     "icon": "mdi-walk"
+    }
+   ],
+   "verified": true,
+   "rating": 4.8,
+   "reviewCount": 24,
+   "serviceRadius": 15
+  },
+  {
+   "id": -4,
+   "user": {
+    "id": -6,
+    "firstName": "Fatima",
+    "lastName": "Zahra",
+    "type": "sitter",
+    "city": {
+     "id": -12,
+     "name": "Fès",
+     "nameAr": "فاس",
+     "latitude": 34.0181,
+     "longitude": -5.0078
+    },
+    "bio": "Calme et patiente avec tous les animaux",
+    "fullName": "Fatima Zahra"
+   },
+   "headline": "Calme et patiente avec tous les animaux",
+   "description": "Calme et patiente avec tous les animaux. Je propose des prestations de qualité adaptées à vos compagnons à Fès.",
+   "hourlyRate": "70.00",
+   "dailyRate": "130.00",
+   "experienceYears": 4,
+   "acceptedAnimalTypes": "cat,bird",
+   "services": [
+    {
+     "id": -2,
+     "code": "pet_sitting",
+     "name": "Garde chez le propriétaire",
+     "nameAr": "الرعاية في منزل المالك",
+     "icon": "mdi-paw"
+    },
+    {
+     "id": -5,
+     "code": "drop_in_visit",
+     "name": "Visite à domicile",
+     "nameAr": "زيارة منزلية",
+     "icon": "mdi-map-marker-check"
+    }
+   ],
+   "verified": true,
+   "rating": 4.7,
+   "reviewCount": 18,
+   "serviceRadius": 15
+  },
+  {
+   "id": -6,
+   "user": {
+    "id": -8,
+    "firstName": "Nadia",
+    "lastName": "Cherkaoui",
+    "type": "sitter",
+    "city": {
+     "id": -18,
+     "name": "Agadir",
+     "nameAr": "أكادير",
+     "latitude": 30.4278,
+     "longitude": -9.5981
+    },
+    "bio": "Maison près de la plage, balades quotidiennes",
+    "fullName": "Nadia Cherkaoui"
+   },
+   "headline": "Maison près de la plage, balades quotidiennes",
+   "description": "Maison près de la plage, balades quotidiennes. Je propose des prestations de qualité adaptées à vos compagnons à Agadir.",
+   "hourlyRate": "75.00",
+   "dailyRate": "140.00",
+   "experienceYears": 6,
+   "acceptedAnimalTypes": "dog,cat",
+   "services": [
+    {
+     "id": -1,
+     "code": "home_boarding",
+     "name": "Garde à domicile (chez le gardien)",
+     "nameAr": "الإيواء في المنزل",
+     "icon": "mdi-home-heart"
+    },
+    {
+     "id": -3,
+     "code": "dog_walking",
+     "name": "Promenade de chien",
+     "nameAr": "تمشية الكلاب",
+     "icon": "mdi-walk"
+    },
+    {
+     "id": -5,
+     "code": "drop_in_visit",
+     "name": "Visite à domicile",
+     "nameAr": "زيارة منزلية",
+     "icon": "mdi-map-marker-check"
+    }
+   ],
+   "verified": true,
+   "rating": 4.6,
+   "reviewCount": 15,
+   "serviceRadius": 15
+  },
+  {
+   "id": -3,
+   "user": {
+    "id": -5,
+    "firstName": "Youssef",
+    "lastName": "Tazi",
+    "type": "sitter",
+    "city": {
+     "id": -9,
+     "name": "Marrakech",
+     "nameAr": "مراكش",
+     "latitude": 31.6295,
+     "longitude": -7.9811
+    },
+    "bio": "Grand jardin pour vos compagnons",
+    "fullName": "Youssef Tazi"
+   },
+   "headline": "Grand jardin pour vos compagnons",
+   "description": "Grand jardin pour vos compagnons. Je propose des prestations de qualité adaptées à vos compagnons à Marrakech.",
+   "hourlyRate": "60.00",
+   "dailyRate": "120.00",
+   "experienceYears": 2,
+   "acceptedAnimalTypes": "dog",
+   "services": [
+    {
+     "id": -1,
+     "code": "home_boarding",
+     "name": "Garde à domicile (chez le gardien)",
+     "nameAr": "الإيواء في المنزل",
+     "icon": "mdi-home-heart"
+    },
+    {
+     "id": -3,
+     "code": "dog_walking",
+     "name": "Promenade de chien",
+     "nameAr": "تمشية الكلاب",
+     "icon": "mdi-walk"
+    },
+    {
+     "id": -4,
+     "code": "day_care",
+     "name": "Garderie de jour",
+     "nameAr": "الحضانة النهارية",
+     "icon": "mdi-weather-sunny"
+    }
+   ],
+   "verified": false,
+   "rating": 4.5,
+   "reviewCount": 12,
+   "serviceRadius": 15
+  },
+  {
+   "id": -5,
+   "user": {
+    "id": -7,
+    "firstName": "Amine",
+    "lastName": "Benjelloun",
+    "type": "sitter",
+    "city": {
+     "id": -15,
+     "name": "Tanger",
+     "nameAr": "طنجة",
+     "latitude": 35.7595,
+     "longitude": -5.834
+    },
+    "bio": "Disponible 7j/7 pour vos animaux",
+    "fullName": "Amine Benjelloun"
+   },
+   "headline": "Disponible 7j/7 pour vos animaux",
+   "description": "Disponible 7j/7 pour vos animaux. Je propose des prestations de qualité adaptées à vos compagnons à Tanger.",
+   "hourlyRate": "55.00",
+   "dailyRate": "110.00",
+   "experienceYears": 3,
+   "acceptedAnimalTypes": "dog,cat",
+   "services": [
+    {
+     "id": -3,
+     "code": "dog_walking",
+     "name": "Promenade de chien",
+     "nameAr": "تمشية الكلاب",
+     "icon": "mdi-walk"
+    },
+    {
+     "id": -4,
+     "code": "day_care",
+     "name": "Garderie de jour",
+     "nameAr": "الحضانة النهارية",
+     "icon": "mdi-weather-sunny"
+    }
+   ],
+   "verified": false,
+   "rating": 4.3,
+   "reviewCount": 7,
+   "serviceRadius": 15
+  }
+ ],
+ "reviews": [
+  {
+   "id": -4,
+   "author": {
+    "id": -2,
+    "firstName": "Yasmine",
+    "lastName": "Bennani",
+    "fullName": "Yasmine Bennani"
+   },
+   "target": {
+    "id": -6,
+    "firstName": "Fatima",
+    "lastName": "Zahra",
+    "fullName": "Fatima Zahra"
+   },
+   "rating": 3,
+   "comment": "Excellent gardien, très attentionné avec Rex !"
+  },
+  {
+   "id": -5,
+   "author": {
+    "id": -2,
+    "firstName": "Yasmine",
+    "lastName": "Bennani",
+    "fullName": "Yasmine Bennani"
+   },
+   "target": {
+    "id": -7,
+    "firstName": "Amine",
+    "lastName": "Benjelloun",
+    "fullName": "Amine Benjelloun"
+   },
+   "rating": 3,
+   "comment": "Excellent gardien, très attentionné avec Rex !"
+  },
+  {
+   "id": -6,
+   "author": {
+    "id": -2,
+    "firstName": "Yasmine",
+    "lastName": "Bennani",
+    "fullName": "Yasmine Bennani"
+   },
+   "target": {
+    "id": -8,
+    "firstName": "Nadia",
+    "lastName": "Cherkaoui",
+    "fullName": "Nadia Cherkaoui"
+   },
+   "rating": 5,
+   "comment": "Excellent gardien, très attentionné avec Rex !"
+  },
+  {
+   "id": -2,
+   "author": {
+    "id": -2,
+    "firstName": "Yasmine",
+    "lastName": "Bennani",
+    "fullName": "Yasmine Bennani"
+   },
+   "target": {
+    "id": -4,
+    "firstName": "Salma",
+    "lastName": "Idrissi",
+    "fullName": "Salma Idrissi"
+   },
+   "rating": 5,
+   "comment": "Excellent gardien, très attentionné avec Rex !"
+  },
+  {
+   "id": -3,
+   "author": {
+    "id": -2,
+    "firstName": "Yasmine",
+    "lastName": "Bennani",
+    "fullName": "Yasmine Bennani"
+   },
+   "target": {
+    "id": -5,
+    "firstName": "Youssef",
+    "lastName": "Tazi",
+    "fullName": "Youssef Tazi"
+   },
+   "rating": 5,
+   "comment": "Excellent gardien, très attentionné avec Rex !"
+  },
+  {
+   "id": -1,
+   "author": {
+    "id": -2,
+    "firstName": "Yasmine",
+    "lastName": "Bennani",
+    "fullName": "Yasmine Bennani"
+   },
+   "target": {
+    "id": -3,
+    "firstName": "Karim",
+    "lastName": "El Alaoui",
+    "fullName": "Karim El Alaoui"
+   },
+   "rating": 5,
+   "comment": "Excellent gardien, très attentionné avec Rex !"
+  }
+ ]
+}
