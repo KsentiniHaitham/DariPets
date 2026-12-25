@@ -19,7 +19,7 @@ use Symfony\Component\Validator\Constraints as Assert;
         new GetCollection(security: "is_granted('ROLE_USER')"),
         new Get(security: "is_granted('ROLE_USER') and (object.getOwner() == user or object.getSitter() == user)"),
         new Post(security: "is_granted('ROLE_USER')", processor: BookingProcessor::class),
-        new Patch(security: "is_granted('ROLE_USER') and (object.getOwner() == user or object.getSitter() == user)", processor: BookingProcessor::class),
+        new Patch(security: "is_granted('ROLE_USER') and (object.getOwner() == user or object.getSitter() == user)", denormalizationContext: ['groups' => ['booking:patch']], processor: BookingProcessor::class),
     ],
     normalizationContext: ['groups' => ['booking:read']],
     denormalizationContext: ['groups' => ['booking:write']],
@@ -70,7 +70,7 @@ class Booking
     private ?\DateTimeImmutable $endDate = null;
 
     #[ORM\Column(length: 20)]
-    #[Groups(['booking:read', 'booking:write'])]
+    #[Groups(['booking:read', 'booking:patch'])]
     private string $status = self::STATUS_PENDING;
 
     /** Montant total payé par le propriétaire, en MAD */

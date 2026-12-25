@@ -10,6 +10,7 @@ use App\Entity\User;
 use App\Service\AppNotifier;
 use Symfony\Bundle\SecurityBundle\Security;
 use Symfony\Component\DependencyInjection\Attribute\Autowire;
+use Symfony\Component\HttpKernel\Exception\AccessDeniedHttpException;
 
 /**
  * À la création d'une réservation :
@@ -49,6 +50,9 @@ final class BookingProcessor implements ProcessorInterface
             $data->setStatus(Booking::STATUS_PENDING);
         } elseif ($data instanceof Booking && ($context['previous_data'] ?? null) instanceof Booking) {
             $previousStatus = $context['previous_data']->getStatus();
+            if ($previousStatus !== $data->getStatus()) {
+                $this->assertTransitionAllowed($data, $previousStatus);
+            }
         }
 
         $result = $this->persistProcessor->process($data, $operation, $uriVariables, $context);
@@ -63,6 +67,25 @@ final class BookingProcessor implements ProcessorInterface
         }
 
         return $result;
+    }
+
+    /**
+     * Le statut « payée » n'est posé que par le rappel vérifié de CMI (PaymentController),
+     * jamais par une requête d'utilisateur.
+     */
+    private function assertTransitionAllowed(Booking $b, string $from): void
+    {
+        $isSitter = $this->security->getUser() === $b->getSitter();
+        $allowed = match ($b->getStatus()) {
+            Booking::STATUS_ACCEPTED, Booking::STATUS_REJECTED => $isSitter && $from === Booking::STATUS_PENDING,
+            Booking::STATUS_COMPLETED => $isSitter && $from === Booking::STATUS_PAID,
+            Booking::STATUS_CANCELLED => \in_array($from, [Booking::STATUS_PENDING, Booking::STATUS_ACCEPTED], true),
+            default => false,
+        };
+
+        if (!$allowed) {
+            throw new AccessDeniedHttpException('Changement de statut non autorisé.');
+        }
     }
 
     private function notifyNewRequest(Booking $b): void

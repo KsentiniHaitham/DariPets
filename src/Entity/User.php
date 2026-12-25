@@ -24,8 +24,9 @@ use Symfony\Component\Validator\Constraints as Assert;
 #[ORM\Table(name: '`user`')]
 #[ApiResource(
     operations: [
-        new GetCollection(),
-        new Get(),
+        // Collection limitée à soi-même par OwnedCollectionExtension (sauf admin)
+        new GetCollection(security: "is_granted('ROLE_USER')"),
+        new Get(security: "is_granted('ROLE_ADMIN') or object == user"),
         new Post(
             uriTemplate: '/register',
             normalizationContext: ['groups' => ['user:read']],

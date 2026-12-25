@@ -16,9 +16,10 @@ use Symfony\Component\Validator\Constraints as Assert;
 #[ORM\Entity(repositoryClass: AnimalRepository::class)]
 #[ApiResource(
     operations: [
-        new GetCollection(),
-        new Get(),
-        new Post(security: "is_granted('ROLE_USER')"),
+        // Collection limitée à ses propres animaux par OwnedCollectionExtension (sauf admin)
+        new GetCollection(security: "is_granted('ROLE_USER')"),
+        new Get(security: "is_granted('ROLE_ADMIN') or object.getOwner() == user"),
+        new Post(security: "is_granted('ROLE_USER')", securityPostDenormalize: "object.getOwner() == user"),
         new Put(security: "object.getOwner() == user"),
         new Delete(security: "object.getOwner() == user"),
     ],

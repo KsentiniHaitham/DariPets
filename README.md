@@ -40,7 +40,9 @@ npm install
 npm run dev        # http://localhost:5173 (proxy /api -> :8004)
 ```
 
-## Comptes de démo (mot de passe : `password`)
+## Comptes de démo
+
+Mot de passe : la variable `DEMO_PASSWORD` (`password` en développement local seulement).
 
 | Rôle | Email |
 |------|-------|
@@ -79,7 +81,7 @@ CMI_GATEWAY_URL=https://testpayment.cmi.co.ma/fim/est3Dgate   # sandbox
 APP_ENV=prod
 APP_SECRET=<chaîne aléatoire 32+ caractères>
 DATABASE_URL=postgresql://postgres.xxxx:MOT_DE_PASSE@aws-0-eu-west-1.pooler.supabase.com:6543/postgres?serverVersion=15&charset=utf8
-JWT_PASSPHRASE=<chaîne aléatoire>
+JWT_PASSPHRASE=<chaîne aléatoire de 32 caractères minimum>
 CORS_ALLOW_ORIGIN=^https://.*\.vercel\.app$
 COMMISSION_RATE=0.15
 CMI_* (voir .env quand les identifiants marchands seront disponibles)
@@ -91,7 +93,8 @@ VITE_API_URL=https://<ton-service>.onrender.com/api
 ```
 
 ### Données de démo (optionnel, après le 1er déploiement)
-Depuis le Shell Render : `php bin/console doctrine:fixtures:load --no-interaction`
+Définir `DEMO_PASSWORD=<mot de passe choisi>` sur Render, puis depuis le Shell Render :
+`php bin/console doctrine:fixtures:load --no-interaction` (⚠️ efface les données existantes)
 
 ## Reste à faire (post-MVP)
 

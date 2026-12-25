@@ -67,6 +67,11 @@ final class CmiClient
      */
     public function isCallbackValid(array $data): bool
     {
+        // Sans vraie clé marchande, n'importe qui pourrait fabriquer un rappel « payé »
+        if ($this->storeKey === '' || str_starts_with($this->storeKey, 'CHANGE_ME')) {
+            return false;
+        }
+
         $received = $data['HASH'] ?? '';
         if ($received === '') {
             return false;

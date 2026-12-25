@@ -14,7 +14,7 @@ use Symfony\Component\Validator\Constraints as Assert;
 #[ORM\Entity(repositoryClass: MessageRepository::class)]
 #[ApiResource(
     operations: [
-        new Get(security: "is_granted('ROLE_USER')"),
+        new Get(security: "is_granted('ROLE_USER') and object.getConversation().getParticipants().contains(user)", forceEager: false),
         new Post(security: "is_granted('ROLE_USER')", processor: MessageProcessor::class),
     ],
     normalizationContext: ['groups' => ['message:read', 'conversation:read']],

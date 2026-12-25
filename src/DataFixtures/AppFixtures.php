@@ -12,16 +12,24 @@ use App\Entity\Service;
 use App\Entity\User;
 use Doctrine\Bundle\FixturesBundle\Fixture;
 use Doctrine\Persistence\ObjectManager;
+use Symfony\Component\DependencyInjection\Attribute\Autowire;
 use Symfony\Component\PasswordHasher\Hasher\UserPasswordHasherInterface;
 
 class AppFixtures extends Fixture
 {
-    public function __construct(private UserPasswordHasherInterface $hasher)
-    {
+    public function __construct(
+        private UserPasswordHasherInterface $hasher,
+        #[Autowire('%env(DEMO_PASSWORD)%')]
+        private string $demoPassword,
+    ) {
     }
 
     public function load(ObjectManager $manager): void
     {
+        if ($this->demoPassword === '') {
+            throw new \RuntimeException('Définissez DEMO_PASSWORD avant de charger les données de démo.');
+        }
+
         // --- Régions du Maroc (avec quelques villes par région) ---
         $geo = [
             'Casablanca-Settat' => ['الدار البيضاء سطات', [
@@ -101,7 +109,7 @@ class AppFixtures extends Fixture
             ->setFirstName('Admin')->setLastName('Animaute')
             ->setType(User::TYPE_OWNER)
             ->setRoles(['ROLE_ADMIN']);
-        $admin->setPassword($this->hasher->hashPassword($admin, 'password'));
+        $admin->setPassword($this->hasher->hashPassword($admin, $this->demoPassword));
         $manager->persist($admin);
 
         // --- Propriétaire de démo ---
@@ -111,7 +119,7 @@ class AppFixtures extends Fixture
             ->setType(User::TYPE_OWNER)
             ->setPhone('+212600000001')
             ->setCity($cities['Casablanca']);
-        $owner->setPassword($this->hasher->hashPassword($owner, 'password'));
+        $owner->setPassword($this->hasher->hashPassword($owner, $this->demoPassword));
         $manager->persist($owner);
 
         $owner->setAvatar('https://i.pravatar.cc/300?img=47');
@@ -148,7 +156,7 @@ class AppFixtures extends Fixture
                 ->setBio($bio)
                 ->setAvatar('https://i.pravatar.cc/300?img=' . $avatarIds[$idx % count($avatarIds)])
                 ->setPhone('+2126' . random_int(10000000, 99999999));
-            $u->setPassword($this->hasher->hashPassword($u, 'password'));
+            $u->setPassword($this->hasher->hashPassword($u, $this->demoPassword));
             $manager->persist($u);
             $sitterEntities[] = [$u, $daily, $svcCodes];
 
